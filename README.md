@@ -1,18 +1,39 @@
-# Team 21 — EECS 106A project report
+# Autonomous Drone Battery Insertion
 
-A static website, with no build step. Open `index.html` locally to preview; the embedded YouTube video requires internet and may work best on the deployed site.
+UC Berkeley EECS 106A | Fall 2026 | Team 21  
+In collaboration with Foundry Robotics
 
-## Deploy with GitHub Pages
-1. Create a repository on GitHub (public if course access requires it and team/Foundry approve public sharing).
-2. Upload `index.html`, `style.css`, and the `assets` folder, keeping the same directory structure. Do not upload the ZIP itself.
-3. In Settings → Pages, choose Deploy from a branch, main, / (root), and Save.
-4. Open the published Pages URL, verify video playback on a signed-out browser, and submit the URL to Gradescope.
+[View Project Website & Demo](https://dfirooza.github.io/eecs106a-team21/)
 
-## Before submission
-- Add the four team-confirmed individual contributions in index.html; expand the short bios if desired.
-- Add authorized source/CAD/datasheet links and any required authored URDF or launch files (or explain why not applicable).
-- Verify reported metrics and operator approval details against the final run; add end-to-end success counts if available.
-- Confirm permission to publish the project figures and video. Check that YouTube embedding is enabled.
-- Confirm the current Gradescope deadline; the provided instructions show a prior semester date.
+## Overview
 
-No credentials or private network configuration are included. The images are extracted from the final team presentation.
+This project explores autonomous battery insertion for drones using robotic
+manipulation. The goal is to automate a physical maintenance task that
+would otherwise require human intervention, supporting longer periods
+of autonomous drone operation.
+
+## Technical Areas
+
+- Robotic manipulation and motion planning
+- Coordinate frame transformations and kinematics
+- Precision alignment and battery insertion
+- Mechanical design and system integration
+- Experimental validation and performance evaluation
+
+## Project Report
+
+The project website documents our system architecture, implementation,
+experimental results, challenges, and final demonstration.
+
+[Read the full project report](https://dfirooza.github.io/eecs106a-team21/)
+
+## Repository Structure
+
+- `index.html` — Interactive project report
+- `style.css` — Website styling
+- `assets/` — Project images, figures, and supporting media
+
+## Acknowledgments
+
+Developed as part of UC Berkeley's EECS 106A: Introduction to Robotics
+in collaboration with Foundry Robotics.
