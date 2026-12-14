@@ -29,9 +29,11 @@ experimental results, challenges, and final demonstration.
 
 ## Repository Structure
 
-- `index.html` — Interactive project report
+- `index.html` — Project report (single page)
 - `style.css` — Website styling
-- `assets/` — Project images, figures, and supporting media
+- `script.js` — Navigation highlight, scroll reveal, GIF play/pause, chart animation
+- `assets/` — Photos, perception outputs and diagrams
+- `media/` — Compressed GIFs of the hardware trials, plus a still frame for each
 
 ## Acknowledgments
 
